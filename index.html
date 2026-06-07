@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Palette Generator</title>
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎨 Palette Forge</h1>
+      <p class="subtitle">Generate harmonious color palettes in seconds</p>
+    </header>
+
+    <div class="controls">
+      <div class="control-group">
+        <label for="modeSelect">Harmony</label>
+        <select id="modeSelect">
+          <option value="random">Random</option>
+          <option value="analogous">Analogous</option>
+          <option value="complementary">Complementary</option>
+          <option value="triadic">Triadic</option>
+          <option value="monochromatic">Monochromatic</option>
+          <option value="tetradic">Tetradic</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="countSelect">Colors</label>
+        <select id="countSelect">
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5" selected>5</option>
+          <option value="6">6</option>
+          <option value="8">8</option>
+        </select>
+      </div>
+      <button id="generateBtn" class="btn-primary">🎲 Generate</button>
+      <button id="exportCssBtn" class="btn-secondary" title="Export as CSS variables">📋 CSS</button>
+      <button id="exportSvgBtn" class="btn-secondary" title="Export as SVG swatch">🖼️ SVG</button>
+    </div>
+
+    <div class="palette" id="palette"></div>
+
+    <div class="toast" id="toast"></div>
+
+    <footer>
+      <p>Click any color to copy its hex code &middot; Press <kbd>Space</kbd> to generate</p>
+    </footer>
+  </div>
+
+  <script src="src/palette.js"></script>
+</body>
+</html>
